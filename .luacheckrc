@@ -6,13 +6,11 @@ globals = {
 
 read_globals = {
 	"core",
-	"minetest",
 	"default",
 	"ItemStack",
 	"dump",
 	"vector",
 	"creative",
-
 	string = {fields = {"split", "trim"}},
 	table = {fields = {"copy", "getn"}},
 }
